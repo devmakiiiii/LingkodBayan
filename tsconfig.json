@@ -7,7 +7,11 @@
     ],
     "allowJs": true,
     "target": "ES6",
-    "skipLibCheck": true,
+    // Note: skipLibCheck is kept to bypass type checks on auto-generated Next.js
+    // route type definitions (.next/dev/types/routes.d.ts). The generated types
+    // are managed by Next.js and may include library types that conflict with
+    // the project's strict settings. Instead of disabling all lib checks,
+    // we exclude .next/dev/types from type resolution.
     "strict": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
@@ -37,6 +41,7 @@
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    ".next/dev/types"
   ]
 }
